@@ -123,7 +123,7 @@ function App() {
                   <div className="aspect-square rounded-2xl overflow-hidden border-4 border-blue-50 shadow-xl">
                     <img
                       src={profilePic}
-                      alt="Turashimye Chretien"
+                      alt="Peace Namahoro"
                       className="w-full h-full object-cover"
                     />
                   </div>
@@ -134,22 +134,22 @@ function App() {
               <div className="bg-gray-50 p-6 rounded-3xl space-y-4 shadow-xl">
                 <div className="flex items-center gap-3 text-blue-900 hover:text-blue-700 transition-colors">
                   <PhoneIcon className="w-5 h-5 flex-shrink-0" />
-                  <a href="tel:+250788841213" className="text-lg font-medium">+250 788 841 213</a>
+                  <a href="+250784634309" className="text-lg font-medium">+250784634309</a>
                 </div>
                 <div className="flex items-center gap-3 text-blue-900 hover:text-blue-700 transition-colors">
                   <PhoneIcon className="w-5 h-5 flex-shrink-0" />
-                  <a href="tel:+250739003950" className="text-lg font-medium">+250 739 003 950</a>
+                  <a href="+250784634309" className="text-lg font-medium">+250784634309</a>
                 </div>
                 <div className="flex items-center gap-3 text-blue-900 hover:text-blue-700 transition-colors">
                   <MailIcon className="w-5 h-5 flex-shrink-0" />
-                  <a href="mailto:turachretien@gmail.com" className="text-lg font-medium">turachretien@gmail.com</a>
+                  <a href="mailto:peacenam09@gmail.com" className="text-lg font-medium">peacenam09@gmail.com</a>
                 </div>
               </div>
 
               {/* Social Links */}
               <div className="flex gap-4 justify-center">
                 <a
-                  href="https://linkedin.com/in/chretie17"
+                  href="https://www.linkedin.com/in/peace-namahoro-b04aba221/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-blue-900 p-4 rounded-xl text-white hover:bg-blue-700 transition-all duration-300 hover:-translate-y-1 shadow-lg"
@@ -179,7 +179,7 @@ function App() {
             <div className="lg:col-span-7 space-y-8">
               <div className="bg-gray-50 p-8 rounded-3xl shadow-xl">
                 <h1 className="text-5xl md:text-7xl font-bold text-blue-900 mb-6 tracking-tight leading-tight">
-                  Turashimye Chretien
+                  Peace Namahoro
                 </h1>
                 <div className="space-y-6">
                   <div>
@@ -402,7 +402,7 @@ function App() {
             <div className="bg-white p-6 rounded-3xl flex flex-col items-center text-center shadow-xl">
               <MailIcon className="w-8 h-8 text-blue-900 mb-4" />
               <h3 className="text-xl font-semibold text-blue-900 mb-2">Email</h3>
-              <p className="text-blue-800">turachretien@gmail.com</p>
+              <p className="text-blue-800">peacenam09@gmail.com</p>
             </div>
             <div className="bg-white p-6 rounded-3xl flex flex-col items-center text-center shadow-xl">
               <Globe2Icon className="w-8 h-8 text-blue-900 mb-4" />
@@ -416,7 +416,7 @@ function App() {
       <footer className="py-12 text-center text-blue-800 border-t border-gray-200 bg-white">
         <div className="max-w-7xl mx-auto px-4">
           <p className="text-xl flex items-center justify-center gap-2">
-            Crafted with <SparklesIcon className="w-6 h-6 text-blue-900" /> by Turashimye Chretien © {new Date().getFullYear()}
+            Crafted with <SparklesIcon className="w-6 h-6 text-blue-900" /> by Peace Namahoro © {new Date().getFullYear()}
           </p>
         </div>
       </footer>
